@@ -1,0 +1,15 @@
+contentOrigin:
+  repofiles:
+    - ./ubi.repo
+packages:
+  - python3-pip
+  - python3-devel
+  - gcc
+  - gcc-c++
+  - make
+  - autoconf
+  - automake
+  - libtool
+  - cmake
+
+arches: [x86_64, aarch64]

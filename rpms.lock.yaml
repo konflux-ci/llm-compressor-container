@@ -1,0 +1,2059 @@
+---
+lockfileVersion: 1
+lockfileVendor: redhat
+arches:
+- arch: aarch64
+  packages:
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/a/autoconf-2.71-12.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 757991
+    checksum: sha256:a4e44268f40e103e5e4e555923c2050d3fabe24975784a68e2c2d1f654f4c85c
+    name: autoconf
+    evr: 2.71-12.el10
+    sourcerpm: autoconf-2.71-12.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/a/automake-1.16.5-20.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 723321
+    checksum: sha256:47a8e1dad5bdac47944e6bbb0ce2468590058e42448ab2912b3537cebedc483f
+    name: automake
+    evr: 1.16.5-20.el10
+    sourcerpm: automake-1.16.5-20.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/c/cmake-3.30.5-3.el10_0.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 8318470
+    checksum: sha256:36d2eab135afdefdd0293cf202073ac25886513c011551dc722b97d2db14cb78
+    name: cmake
+    evr: 3.30.5-3.el10_0
+    sourcerpm: cmake-3.30.5-3.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/c/cmake-data-3.30.5-3.el10_0.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 2668885
+    checksum: sha256:764a9d940fdc9304828bdbd44fc53cf3686f83e0f0956d25f2a6a1fcb0dd6112
+    name: cmake-data
+    evr: 3.30.5-3.el10_0
+    sourcerpm: cmake-3.30.5-3.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/c/cmake-filesystem-3.30.5-3.el10_0.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 24089
+    checksum: sha256:08557c5274a617edecc9dd5e2a49b97644136f67e12927a84b019bbc7b382c3c
+    name: cmake-filesystem
+    evr: 3.30.5-3.el10_0
+    sourcerpm: cmake-3.30.5-3.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/c/cpp-14.2.1-7.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 11614103
+    checksum: sha256:4d8f102414056a03637f45785dbbfef778318df2854e1a78e850f9031718833a
+    name: cpp
+    evr: 14.2.1-7.el10
+    sourcerpm: gcc-14.2.1-7.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/e/emacs-filesystem-29.4-10.el10_0.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 10973
+    checksum: sha256:094e71fe509ea688d180c0185d3cda2c0cc20c7504a98488c5b9d0ce5d59229e
+    name: emacs-filesystem
+    evr: 1:29.4-10.el10_0
+    sourcerpm: emacs-29.4-10.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/g/gcc-14.2.1-7.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 35480010
+    checksum: sha256:95c172951992b44083e9b3944b5b27676a4cdddbddf7fc0eebd331f2e1dfbdb6
+    name: gcc
+    evr: 14.2.1-7.el10
+    sourcerpm: gcc-14.2.1-7.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/g/gcc-c++-14.2.1-7.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 13883612
+    checksum: sha256:b653cc486a9a814f7dff62a27c932313c5fe11d5a1487a2cab1a7d4da85e2cb5
+    name: gcc-c++
+    evr: 14.2.1-7.el10
+    sourcerpm: gcc-14.2.1-7.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/g/glibc-devel-2.39-46.el10_0.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 612983
+    checksum: sha256:5e9095a7b72780f56f5406983efa63f43b7e959c431c7157d933ad4f8bc4908c
+    name: glibc-devel
+    evr: 2.39-46.el10_0
+    sourcerpm: glibc-2.39-46.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/k/kernel-headers-6.12.0-55.38.1.el10_0.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 2421441
+    checksum: sha256:4861a18c70fd5ce376ac2cca1bd7a2502c93e4447f1e0f461bdef74d69cc1cff
+    name: kernel-headers
+    evr: 6.12.0-55.38.1.el10_0
+    sourcerpm: kernel-6.12.0-55.38.1.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/l/libasan-14.2.1-7.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 507103
+    checksum: sha256:9bcaa6e9f834e22b596e810353634953a3802b92d4517615d3466135164d9de6
+    name: libasan
+    evr: 14.2.1-7.el10
+    sourcerpm: gcc-14.2.1-7.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/l/libmpc-1.3.1-7.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 77469
+    checksum: sha256:9fb353bc4d020f1a1634aceab84c4889c1193aad607c3eb603bc5bb02127556e
+    name: libmpc
+    evr: 1.3.1-7.el10
+    sourcerpm: libmpc-1.3.1-7.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/l/libstdc++-devel-14.2.1-7.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 2962808
+    checksum: sha256:e4f62f79f93cb1696b5db928181766c5e7950484cec5432562790f2a956cf657
+    name: libstdc++-devel
+    evr: 14.2.1-7.el10
+    sourcerpm: gcc-14.2.1-7.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/l/libtool-2.4.7-13.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 616969
+    checksum: sha256:ae0831204562a4193b3de904071c08e2fa91df124cc1791874e522c1c1235740
+    name: libtool
+    evr: 2.4.7-13.el10
+    sourcerpm: libtool-2.4.7-13.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/l/libubsan-14.2.1-7.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 222168
+    checksum: sha256:3eade416fac2df0b9f8e7c5ce797f3e3ae6d6438657756e1f57df2b553dd1c25
+    name: libubsan
+    evr: 14.2.1-7.el10
+    sourcerpm: gcc-14.2.1-7.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/l/libuv-1.51.0-1.el10_0.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 266201
+    checksum: sha256:788e9fbb8910855886a776dc1415d9bce5a49d1818e930e0fcf4e27cb8c18215
+    name: libuv
+    evr: 1:1.51.0-1.el10_0
+    sourcerpm: libuv-1.51.0-1.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/l/libxcrypt-devel-4.4.36-10.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 34008
+    checksum: sha256:7244a65268c3523d00b24ab0f4b99f97bf7876a569ba773791ca0dc6d4d02d79
+    name: libxcrypt-devel
+    evr: 4.4.36-10.el10
+    sourcerpm: libxcrypt-4.4.36-10.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/m/m4-1.4.19-11.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 312523
+    checksum: sha256:2c24af037d64fd5b16c1286caad87910abebe4b396533cb2e19b3d6bacabe7ba
+    name: m4
+    evr: 1.4.19-11.el10
+    sourcerpm: m4-1.4.19-11.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-AutoLoader-5.74-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 22487
+    checksum: sha256:3adf5d0aea219502bc653e3ea9d1fafe4a918e1037a0fb5dfba66d46332b79ff
+    name: perl-AutoLoader
+    evr: 5.74-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-B-1.89-512.2.el10_0.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 182835
+    checksum: sha256:9761f1503f4b66ac80f6f63aaad27074a2df3bae15eae5539aeaeb778131f9d9
+    name: perl-B
+    evr: 1.89-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Carp-1.54-511.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 32152
+    checksum: sha256:e33d8c709b3dbb274aaafcfe4226a7f4b3b134554a08ba16140dda9368f0655e
+    name: perl-Carp
+    evr: 1.54-511.el10
+    sourcerpm: perl-Carp-1.54-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Class-Struct-0.68-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 23329
+    checksum: sha256:ddd41baecacfec46ed07973db48326a7ebf483dcc6ca2b10b049350202b629c4
+    name: perl-Class-Struct
+    evr: 0.68-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Data-Dumper-2.189-512.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 60130
+    checksum: sha256:e0fcc3f4684e15eca305a7e7b384d0203061ef430361b39647d82776789113f3
+    name: perl-Data-Dumper
+    evr: 2.189-512.el10
+    sourcerpm: perl-Data-Dumper-2.189-512.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Digest-1.20-511.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 28853
+    checksum: sha256:f3fc3d8bc266271194c9c22ef75fee991dc188855dae762f8a0dde140d1ae3b3
+    name: perl-Digest
+    evr: 1.20-511.el10
+    sourcerpm: perl-Digest-1.20-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Digest-MD5-2.59-6.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 40646
+    checksum: sha256:e972f0f2be0a1b1ee98fd0da5b8ae286b46fb67e4c2dcb86d187ac9697146f2e
+    name: perl-Digest-MD5
+    evr: 2.59-6.el10
+    sourcerpm: perl-Digest-MD5-2.59-6.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-DynaLoader-1.56-512.2.el10_0.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 27364
+    checksum: sha256:797fc0c68250c59baab1501124c305bb413c44a5e340a3072437379f8221f78c
+    name: perl-DynaLoader
+    evr: 1.56-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Encode-3.21-511.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 1106640
+    checksum: sha256:01e64b08e1dfd9a54a5809b7942c7f2789423a3c584a118b0d6bab3f1899b3cd
+    name: perl-Encode
+    evr: 4:3.21-511.el10
+    sourcerpm: perl-Encode-3.21-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Errno-1.38-512.2.el10_0.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 15994
+    checksum: sha256:388080f55ffa615682671b4482f25f9909dfed36330706414fd69925d73788fa
+    name: perl-Errno
+    evr: 1.38-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Exporter-5.78-511.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 34406
+    checksum: sha256:7717ade5f90dab98aea4217afdc0ffff8971ddc79a1ba34e133d4dd719e7f499
+    name: perl-Exporter
+    evr: 5.78-511.el10
+    sourcerpm: perl-Exporter-5.78-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Fcntl-1.18-512.2.el10_0.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 31214
+    checksum: sha256:2723fec6e5b8569a4b4ecbffbf0aa03f390a7099a2e68aaecbc3cbead3936705
+    name: perl-Fcntl
+    evr: 1.18-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-File-Basename-2.86-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 18308
+    checksum: sha256:d88970e5564011deb70fc23854ee947fd99c5a9432b0698c986c1ceb50697bc9
+    name: perl-File-Basename
+    evr: 2.86-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-File-Compare-1.100.800-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 14307
+    checksum: sha256:662af4e9ff3c9fe7aa1a71cf34a3e97a2425a7d9c116bbdc79a189a275c57558
+    name: perl-File-Compare
+    evr: 1.100.800-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-File-Copy-2.41-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 21339
+    checksum: sha256:05e4ff380d0ab8ddacc058210e70ffc3036a74afaa86301c412ff6b5fa08069f
+    name: perl-File-Copy
+    evr: 2.41-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-File-Find-1.44-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 26682
+    checksum: sha256:a608d0da545e4f04f4c70c71a152a2104acf289c03a4f3daa3226bd857cefe00
+    name: perl-File-Find
+    evr: 1.44-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-File-Path-2.18-511.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 38358
+    checksum: sha256:deaececfd936dbaa9854f6a84aa1df2715fa299218f79917cff506cca5e381b5
+    name: perl-File-Path
+    evr: 2.18-511.el10
+    sourcerpm: perl-File-Path-2.18-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-File-Temp-0.231.100-512.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 64128
+    checksum: sha256:d7cec8ac7e8a4fe82d09fb3f5fcddc7723b41b0baef680a250ae0f5c27f3709c
+    name: perl-File-Temp
+    evr: 1:0.231.100-512.el10
+    sourcerpm: perl-File-Temp-0.231.100-512.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-File-stat-1.14-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 18196
+    checksum: sha256:b3cf1e12c99db5efe270c1b3c0f1bc476c11ce8767c546ebb330c9e2913cde99
+    name: perl-File-stat
+    evr: 1.14-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-FileHandle-2.05-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 16609
+    checksum: sha256:35e8eba7fb360961b2e6851e89a882f13237de7eea29e62b5c607f56d6453fa7
+    name: perl-FileHandle
+    evr: 2.05-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Getopt-Long-2.58-3.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 69925
+    checksum: sha256:18bcc4a23330f281c9d882843d9a552aefea14012a4a5a71896a646e94f87bd6
+    name: perl-Getopt-Long
+    evr: 1:2.58-3.el10
+    sourcerpm: perl-Getopt-Long-2.58-3.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Getopt-Std-1.14-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 16805
+    checksum: sha256:ed4c349c5eec1c88418ce923908d6084ce4bfc22825c02aab4c0cf77b7f27bf5
+    name: perl-Getopt-Std
+    evr: 1.14-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-HTTP-Tiny-0.088-512.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 61006
+    checksum: sha256:aaba92b1d9a41f453d92c4a37c236331595556d8b1ef3ba27efe79191b2ee348
+    name: perl-HTTP-Tiny
+    evr: 0.088-512.el10
+    sourcerpm: perl-HTTP-Tiny-0.088-512.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-IO-1.55-512.2.el10_0.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 82642
+    checksum: sha256:e7c806b14d902b989dc82c97b452aaa6c61480db2f1e13a3270c759edce16e42
+    name: perl-IO
+    evr: 1.55-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-IO-Socket-IP-0.42-512.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 46270
+    checksum: sha256:fc53776bb07d9a12c61b2e2160abda314f0fb3e3bdccbeedc5d186a9bb9bf162
+    name: perl-IO-Socket-IP
+    evr: 0.42-512.el10
+    sourcerpm: perl-IO-Socket-IP-0.42-512.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-IO-Socket-SSL-2.085-3.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 236244
+    checksum: sha256:f78f083f60a73ca447d6727d11cd2182de85acc787369f378e6b1067dbe94eba
+    name: perl-IO-Socket-SSL
+    evr: 2.085-3.el10
+    sourcerpm: perl-IO-Socket-SSL-2.085-3.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-IPC-Open3-1.22-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 23118
+    checksum: sha256:5e90fee835d98079d15ccda622084965b94f7ca44a17c511b3573743f6b37d07
+    name: perl-IPC-Open3
+    evr: 1.22-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-MIME-Base64-3.16-511.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 34903
+    checksum: sha256:5d6d64ea2e1d61fd38b7e4a942420fb3d42887dda51d95c4c38a7e9fcf004992
+    name: perl-MIME-Base64
+    evr: 3.16-511.el10
+    sourcerpm: perl-MIME-Base64-3.16-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Mozilla-CA-20231213-5.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 16659
+    checksum: sha256:c73ab5645016c9965737ee0871cd91ca898ed6220e63c270d852b015f24e1ec6
+    name: perl-Mozilla-CA
+    evr: 20231213-5.el10
+    sourcerpm: perl-Mozilla-CA-20231213-5.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-NDBM_File-1.17-512.2.el10_0.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 23679
+    checksum: sha256:f714c80c8b8bf642eb192f8a0e38dce7d54e4d6f429b5f6f7d32f53d3b402369
+    name: perl-NDBM_File
+    evr: 1.17-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Net-SSLeay-1.94-7.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 394616
+    checksum: sha256:37c23c9257304adc479300c5afd8448556dd08740ccfec1951051566c0dfe5b3
+    name: perl-Net-SSLeay
+    evr: 1.94-7.el10
+    sourcerpm: perl-Net-SSLeay-1.94-7.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-POSIX-2.20-512.2.el10_0.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 100140
+    checksum: sha256:96d0c9fc0d44db6ba4ecd057d2e266bfb5506ac0e7ac768ca63d7e8efa46e929
+    name: perl-POSIX
+    evr: 2.20-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-PathTools-3.91-512.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 91187
+    checksum: sha256:d080c804a84f12d80ac5567ce7783703643a2c36c5cf97cf86af3694065bc0a9
+    name: perl-PathTools
+    evr: 3.91-512.el10
+    sourcerpm: perl-PathTools-3.91-512.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Pod-Escapes-1.07-511.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 22645
+    checksum: sha256:c200e23d737f4f08e231c082ba9efa1151c142b95c2e93668a861ec6e8af6387
+    name: perl-Pod-Escapes
+    evr: 1:1.07-511.el10
+    sourcerpm: perl-Pod-Escapes-1.07-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Pod-Perldoc-3.28.01-512.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 90523
+    checksum: sha256:a58c465c213515cfde8645985bbe1381d2d705c0da208a8629d292288247c186
+    name: perl-Pod-Perldoc
+    evr: 3.28.01-512.el10
+    sourcerpm: perl-Pod-Perldoc-3.28.01-512.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Pod-Simple-3.45-511.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 227878
+    checksum: sha256:14a770a6482afb5d6e59aeb6d9243018fbed2a775f584f1d5aad8bf57436419e
+    name: perl-Pod-Simple
+    evr: 1:3.45-511.el10
+    sourcerpm: perl-Pod-Simple-3.45-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Pod-Usage-2.03-511.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 44178
+    checksum: sha256:526d436304ad58ac2ae714211b4e633ff1dfa5f481c4669c4b3aac36345c3069
+    name: perl-Pod-Usage
+    evr: 4:2.03-511.el10
+    sourcerpm: perl-Pod-Usage-2.03-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Scalar-List-Utils-1.63-511.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 78652
+    checksum: sha256:dcd7dc76ad0abc20bc5e0729d9c4a97c7e7965eccd456650c455eb78b8a16226
+    name: perl-Scalar-List-Utils
+    evr: 5:1.63-511.el10
+    sourcerpm: perl-Scalar-List-Utils-1.63-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-SelectSaver-1.02-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 12745
+    checksum: sha256:230fffbfb3a30a6015c4393db819ab32438b07eeb1d9d77c9ff9e5040104da7b
+    name: perl-SelectSaver
+    evr: 1.02-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Socket-2.038-511.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 60478
+    checksum: sha256:588ac121b589ad6ae952f77e9c590fecd91a7abea9be704fb537c50ea5cf73c7
+    name: perl-Socket
+    evr: 4:2.038-511.el10
+    sourcerpm: perl-Socket-2.038-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Storable-3.32-511.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 102573
+    checksum: sha256:eb04a7039d460fe5ed6c9bdef5e0996b06f950ac3f1e444bcbea0f465aad0d7f
+    name: perl-Storable
+    evr: 1:3.32-511.el10
+    sourcerpm: perl-Storable-3.32-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Symbol-1.09-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 15287
+    checksum: sha256:f0689e090f5a7e58b22516fe6b3fbb0039a4be5113e7dbdcc3e9a8a668a17c8a
+    name: perl-Symbol
+    evr: 1.09-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Term-ANSIColor-5.01-512.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 52067
+    checksum: sha256:1911e024055c4912acf9cb7b36dcafcaaf9011280baf0fb57f8c0f0557f1ee7a
+    name: perl-Term-ANSIColor
+    evr: 5.01-512.el10
+    sourcerpm: perl-Term-ANSIColor-5.01-512.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Term-Cap-1.18-511.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 25395
+    checksum: sha256:1a74bbcf53f340c2db848c898d6a1eccb296503576bd803be46716a3f2d07f05
+    name: perl-Term-Cap
+    evr: 1.18-511.el10
+    sourcerpm: perl-Term-Cap-1.18-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Text-ParseWords-3.31-511.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 19126
+    checksum: sha256:1888de997708159ded07c0a55ea8b843ca8f8b2a6499d7b7841969ac36825ca5
+    name: perl-Text-ParseWords
+    evr: 3.31-511.el10
+    sourcerpm: perl-Text-ParseWords-3.31-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Text-Tabs+Wrap-2024.001-511.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 25047
+    checksum: sha256:939259f36c6068e64c071f6b9904e8013330a06ba7c07569a8db47723afdfeaa
+    name: perl-Text-Tabs+Wrap
+    evr: 2024.001-511.el10
+    sourcerpm: perl-Text-Tabs+Wrap-2024.001-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Thread-Queue-3.14-511.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 24871
+    checksum: sha256:a59b8e63eece83314001a522a88c2f5d33ce306b7381653fa7fa7461805a1b14
+    name: perl-Thread-Queue
+    evr: 3.14-511.el10
+    sourcerpm: perl-Thread-Queue-3.14-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-Time-Local-1.350-511.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 38522
+    checksum: sha256:bc30eb0596ae24503e5baf578b84122b68e3ca8d012562a73406d4afdabfbd6b
+    name: perl-Time-Local
+    evr: 2:1.350-511.el10
+    sourcerpm: perl-Time-Local-1.350-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-URI-5.27-3.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 140970
+    checksum: sha256:27d79250ed875e4700f8e10334e670dacb6692ea3f60f225924d238a015dd4c5
+    name: perl-URI
+    evr: 5.27-3.el10
+    sourcerpm: perl-URI-5.27-3.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-base-2.27-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 17341
+    checksum: sha256:287ea390eee501bd5a8f615589df285926eb7986c2384728bee729fbd7117bea
+    name: perl-base
+    evr: 2.27-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-constant-1.33-512.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 26066
+    checksum: sha256:2004a0ea190e5bf30a12dae628333d4f31bf89c1611ae4283c77fcdadc921f07
+    name: perl-constant
+    evr: 1.33-512.el10
+    sourcerpm: perl-constant-1.33-512.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-if-0.61.000-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 15075
+    checksum: sha256:54ad6569e062d15cd55f84dab92b0283735a4e9ec9adc7ff14555705066f09d1
+    name: perl-if
+    evr: 0.61.000-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-interpreter-5.40.2-512.2.el10_0.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 74619
+    checksum: sha256:8d6f0e058585bf34d4dac491064317bae5f8c7c550844620f9e527835973fef2
+    name: perl-interpreter
+    evr: 4:5.40.2-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-libnet-3.15-512.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 134460
+    checksum: sha256:328e9e9c9c216a2bda6f205ff4637754914a6a21cb9fb792c6c3e7dd8adf8bde
+    name: perl-libnet
+    evr: 3.15-512.el10
+    sourcerpm: perl-libnet-3.15-512.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-libs-5.40.2-512.2.el10_0.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 2452528
+    checksum: sha256:81a36c698cb37b252bf9fa4c7318e838b90f15e86969836a24f5f7818530966b
+    name: perl-libs
+    evr: 4:5.40.2-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-locale-1.12-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 14690
+    checksum: sha256:20d56c81a8673dd9dbf294733196197fb8f900b153b88f802dd9bc85e0bd2a6d
+    name: perl-locale
+    evr: 1.12-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-mro-1.29-512.2.el10_0.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 30822
+    checksum: sha256:23a02f176460c1dcf3e0365ee6666d0daea2bc7b1f87c69f5ae7eae150018db4
+    name: perl-mro
+    evr: 1.29-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-overload-1.37-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 47373
+    checksum: sha256:516e303994e70249739c7375ede3f2622831b816a0762e9147dbb2f030d43fc9
+    name: perl-overload
+    evr: 1.37-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-overloading-0.02-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 13955
+    checksum: sha256:20d3c52eaea4dc758eb0a84ce26ae1d0cc3b556f64d9accbdfd60640cad8b435
+    name: perl-overloading
+    evr: 0.02-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-parent-0.241-512.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 17274
+    checksum: sha256:f1f3a1a07d86b752c46d96da1ef18e2243732c6354c9a3fd1d17a7e224031d5f
+    name: perl-parent
+    evr: 1:0.241-512.el10
+    sourcerpm: perl-parent-0.241-512.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-podlators-5.01-511.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 130744
+    checksum: sha256:6b8001129818f1f4615a4704e679d380b736ae7333a837ba567967660320a6b2
+    name: perl-podlators
+    evr: 1:5.01-511.el10
+    sourcerpm: perl-podlators-5.01-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-threads-2.40-511.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 62423
+    checksum: sha256:d62d3977197724e1d0b0340562d91c99afb129240d1ef0002d5be09a71550a2a
+    name: perl-threads
+    evr: 1:2.40-511.el10
+    sourcerpm: perl-threads-2.40-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-threads-shared-1.69-511.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 49407
+    checksum: sha256:88d00b4ac17ae7bbc798d0cc90e716850d9353308c9db432ebf245930d3870a2
+    name: perl-threads-shared
+    evr: 1.69-511.el10
+    sourcerpm: perl-threads-shared-1.69-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/perl-vars-1.05-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 14049
+    checksum: sha256:12d8f33c30ae5907ea1510b5c415b66a0a9ed2c02680fc5b68d6145dc5a2d3b4
+    name: perl-vars
+    evr: 1.05-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/python3-devel-3.12.9-2.el10_0.3.aarch64.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 336515
+    checksum: sha256:73b6fc974d508f1b9d50b943cfd1a520b334f25b29550aa42e113da3c7e951d7
+    name: python3-devel
+    evr: 3.12.9-2.el10_0.3
+    sourcerpm: python3.12-3.12.9-2.el10_0.3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/python3-pip-23.3.2-7.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 3397252
+    checksum: sha256:4421f205888ae7297aaa6cd49c36cf4aaeb271401ff939c6c671119530f17e1c
+    name: python3-pip
+    evr: 23.3.2-7.el10
+    sourcerpm: python-pip-23.3.2-7.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/b/binutils-2.41-53.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 7017543
+    checksum: sha256:cc4abcced69eddebc6ee7631ba3bc129aa02188aa7accdc76d9e3a04628ddd3c
+    name: binutils
+    evr: 2.41-53.el10
+    sourcerpm: binutils-2.41-53.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/b/binutils-gold-2.41-53.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 964118
+    checksum: sha256:20f138bdb973d886755d2273fdb62a2e90014e003595e5312cb7cd6f49cc4efe
+    name: binutils-gold
+    evr: 2.41-53.el10
+    sourcerpm: binutils-2.41-53.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/e/elfutils-debuginfod-client-0.192-6.el10_0.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 50223
+    checksum: sha256:17ef20dbf6690c3955ff85913ad02470aef430880b87842d0285277078674a37
+    name: elfutils-debuginfod-client
+    evr: 0.192-6.el10_0
+    sourcerpm: elfutils-0.192-6.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/g/groff-base-1.23.0-10.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 1148528
+    checksum: sha256:6081ba010c6814cbe5d4e1c752c6f0381de6c4e6193e1802742f69cde94f3f3d
+    name: groff-base
+    evr: 1.23.0-10.el10
+    sourcerpm: groff-1.23.0-10.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/j/jansson-2.14-3.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 50745
+    checksum: sha256:c086696b0319fe183481eeb8a8f61679fe538f14e78fe83b9bb7995095f9d701
+    name: jansson
+    evr: 2.14-3.el10
+    sourcerpm: jansson-2.14-3.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/l/libatomic-14.2.1-7.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 49013
+    checksum: sha256:ee028e4e3d6c0781d20d263e6f41e4d8be324cf7334a0362f373c98b32b9f2da
+    name: libatomic
+    evr: 14.2.1-7.el10
+    sourcerpm: gcc-14.2.1-7.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/l/libpkgconf-2.1.0-3.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 41845
+    checksum: sha256:2908c348489009174b1a4b2fbccd40abad6a5f20635e3bd481abd0da9d585f14
+    name: libpkgconf
+    evr: 2.1.0-3.el10
+    sourcerpm: pkgconf-2.1.0-3.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/m/make-4.4.1-9.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 602747
+    checksum: sha256:c769abf96f39bf5c24a47f21191ecfc01bddca35203e8798da6adfb94fb45981
+    name: make
+    evr: 1:4.4.1-9.el10
+    sourcerpm: make-4.4.1-9.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/n/ncurses-6.4-14.20240127.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 435756
+    checksum: sha256:1430e31739c6d9518b78b8e51e888671ca9fca01b4cca104af32266146b30fde
+    name: ncurses
+    evr: 6.4-14.20240127.el10
+    sourcerpm: ncurses-6.4-14.20240127.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/p/pkgconf-2.1.0-3.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 49088
+    checksum: sha256:0ead3befa3f846feaccf78813a7cd0858e81b0de8b658ea7a6aef69ec40bc337
+    name: pkgconf
+    evr: 2.1.0-3.el10
+    sourcerpm: pkgconf-2.1.0-3.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/p/pkgconf-m4-2.1.0-3.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 15861
+    checksum: sha256:f6a99c6e64b9358a0b4db60e4fb2b5c858eb0487a504690e80d1b84b9d044995
+    name: pkgconf-m4
+    evr: 2.1.0-3.el10
+    sourcerpm: pkgconf-2.1.0-3.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/p/pkgconf-pkg-config-2.1.0-3.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 12181
+    checksum: sha256:e3fdfa8044e29a44285760db8e765c0d726468bdcb11c9097f3f07a5e14c7749
+    name: pkgconf-pkg-config
+    evr: 2.1.0-3.el10
+    sourcerpm: pkgconf-2.1.0-3.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/v/vim-filesystem-9.1.083-5.el10.noarch.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 23276
+    checksum: sha256:18242b106e6ab191aa2e83115d2008482b571e291a36275eb55665135a279bf0
+    name: vim-filesystem
+    evr: 2:9.1.083-5.el10
+    sourcerpm: vim-9.1.083-5.el10.src.rpm
+  source:
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/a/autoconf-2.71-12.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 1341794
+    checksum: sha256:f502f2a09ccf8425d50c2ffd1e050847d6e331e7649ac1f977fae59f95e87ce7
+    name: autoconf
+    evr: 2.71-12.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/a/automake-1.16.5-20.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 1676125
+    checksum: sha256:f7b484be8fb19df21c23bd1a0809e8d22aabef26a1ea2354dc46ba8ae62a1077
+    name: automake
+    evr: 1.16.5-20.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/c/cmake-3.30.5-3.el10_0.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 11571840
+    checksum: sha256:96b6d58c6103fb79a29ee993d9a8f3b007fda33a451082ac2945e02360c71086
+    name: cmake
+    evr: 3.30.5-3.el10_0
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/e/emacs-29.4-10.el10_0.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 52318431
+    checksum: sha256:6f5fc56347d1ffff63e53b669496a192a6e17f7cd2ededbaa1672ab989d9053a
+    name: emacs
+    evr: 1:29.4-10.el10_0
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/l/libmpc-1.3.1-7.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 796515
+    checksum: sha256:252e2d3c9284f3dbcb30509793f68c2830297e3152882e2d041b3a029eeae0d9
+    name: libmpc
+    evr: 1.3.1-7.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/l/libtool-2.4.7-13.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 1087633
+    checksum: sha256:45e4cf69f9df99a8bedbaa123eaf04915401665339c877c7c7f1ea66126d1fbb
+    name: libtool
+    evr: 2.4.7-13.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/l/libuv-1.51.0-1.el10_0.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 1387473
+    checksum: sha256:7b9bf8f2800d3c666cadc21b42e8c00966b96db39100c896d7638a2e7be8e4ac
+    name: libuv
+    evr: 1:1.51.0-1.el10_0
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/m/m4-1.4.19-11.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 1688868
+    checksum: sha256:0a776536b9a2397d905ff37e9c07e7f34fe0fd9f950973814bef59598b81030d
+    name: m4
+    evr: 1.4.19-11.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-5.40.2-512.2.el10_0.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 14303975
+    checksum: sha256:e3c6c5e07b6e2d189d6a0b3968ce49440daab0c8b375510000ce92683fa1c4d7
+    name: perl
+    evr: 4:5.40.2-512.2.el10_0
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Carp-1.54-511.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 53111
+    checksum: sha256:7e9d71a364138b198618e9ff1ac657c20dc1dd2d5eff53c0c4075d7201044691
+    name: perl-Carp
+    evr: 1.54-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Data-Dumper-2.189-512.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 206667
+    checksum: sha256:485c69a426815f78568cca1d70cea846e315862cae451217645cdeb2939d7569
+    name: perl-Data-Dumper
+    evr: 2.189-512.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Digest-1.20-511.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 32814
+    checksum: sha256:a1152b45a21c4b9eca0c5e943bcdefc54c0092489837b9cc7bb3ba873268dedd
+    name: perl-Digest
+    evr: 1.20-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Digest-MD5-2.59-6.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 69728
+    checksum: sha256:7c6ecba02549b8e8b0c5b099a07e3603514595ed7817b5626f146ad5fd174ade
+    name: perl-Digest-MD5
+    evr: 2.59-6.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Encode-3.21-511.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 1949248
+    checksum: sha256:43edad9bd45f0ef7a409cfcae62c32bbed6184995ae7e6d03fa2a858d08ac62f
+    name: perl-Encode
+    evr: 4:3.21-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Exporter-5.78-511.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 40485
+    checksum: sha256:48d9bfaa76aec9ff29ce837592251a6812e9e827658c280803e70db2fe189891
+    name: perl-Exporter
+    evr: 5.78-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-File-Path-2.18-511.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 53930
+    checksum: sha256:2381a129639c23a57c8bc84487c7ae906318ef9cdf02e7128308b3a773a702ca
+    name: perl-File-Path
+    evr: 2.18-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-File-Temp-0.231.100-512.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 100745
+    checksum: sha256:0f1ea4379356621c2ca25dfb5bc480a2b65c980891adfe704d9a4b8d1ffad6ea
+    name: perl-File-Temp
+    evr: 1:0.231.100-512.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Getopt-Long-2.58-3.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 68825
+    checksum: sha256:98e5017e27b148d24e75454347f0c7f500f1b94bd1e1573492bedb8571971a3d
+    name: perl-Getopt-Long
+    evr: 1:2.58-3.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-HTTP-Tiny-0.088-512.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 105417
+    checksum: sha256:7f42c77779aad726bf828826fca51d3fe02d252f31677e0c4960e83e438240ff
+    name: perl-HTTP-Tiny
+    evr: 0.088-512.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-IO-Socket-IP-0.42-512.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 72799
+    checksum: sha256:478bb971c9be65b6bb52f1763c36c6b108fe6ee03170b227b7675c9e25e82f42
+    name: perl-IO-Socket-IP
+    evr: 0.42-512.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-IO-Socket-SSL-2.085-3.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 387148
+    checksum: sha256:0ff797ab18f97e8842dbedbfb181d87d14f81ffab9cde894a13de1c9bc406de6
+    name: perl-IO-Socket-SSL
+    evr: 2.085-3.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-MIME-Base64-3.16-511.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 53327
+    checksum: sha256:eec3b33bcec963af3a9d5864096eb7319fc03e05d7469162018ad69693c52d30
+    name: perl-MIME-Base64
+    evr: 3.16-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Mozilla-CA-20231213-5.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 171588
+    checksum: sha256:f11fbe7b3efdad16aeb9c72ad80733d4099bb5fa6b591d22628918fa1227b5c4
+    name: perl-Mozilla-CA
+    evr: 20231213-5.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Net-SSLeay-1.94-7.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 747337
+    checksum: sha256:d857211b4b2634f46b20fa6ac1363a423ef6e4cf2e98317aa70068adfaee7efe
+    name: perl-Net-SSLeay
+    evr: 1.94-7.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-PathTools-3.91-512.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 165210
+    checksum: sha256:c7db9d830d3160fc29ef3bd258bf35dc7771a2fde1a3ec746f2d4bd4e4da4b1e
+    name: perl-PathTools
+    evr: 3.91-512.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Pod-Escapes-1.07-511.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 30065
+    checksum: sha256:54a7762532a3c826bad9bb055ebd00c9cf574698a8578715594ba0f1dea074b0
+    name: perl-Pod-Escapes
+    evr: 1:1.07-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Pod-Perldoc-3.28.01-512.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 241641
+    checksum: sha256:96d07f7050c151d9864b296c6c38524d2b51063a5d6ad7aa4d6d25cfc3fc19d8
+    name: perl-Pod-Perldoc
+    evr: 3.28.01-512.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Pod-Simple-3.45-511.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 328417
+    checksum: sha256:82c8b599d5cadd0cb35cf400f04776f3a6156b5766591223df818bdec7810f69
+    name: perl-Pod-Simple
+    evr: 1:3.45-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Pod-Usage-2.03-511.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 105854
+    checksum: sha256:aae174180cd1997f803f68b3d4a649fad43627adee752d910a05253d988a7506
+    name: perl-Pod-Usage
+    evr: 4:2.03-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Scalar-List-Utils-1.63-511.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 208183
+    checksum: sha256:10c36770dc391f0e0fb0b013ac566bc6e78de3d8dd156427aa896377edf7bb28
+    name: perl-Scalar-List-Utils
+    evr: 5:1.63-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Socket-2.038-511.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 74722
+    checksum: sha256:7cc6d1178c77245cd503ec98c1b9b6b952109d63690586eafe53b4b5dc5f718d
+    name: perl-Socket
+    evr: 4:2.038-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Storable-3.32-511.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 286521
+    checksum: sha256:c1483749ad9636ab5a6c311186084cdeba6af53db9eccdf315a5bed9f70d190b
+    name: perl-Storable
+    evr: 1:3.32-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Term-ANSIColor-5.01-512.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 79895
+    checksum: sha256:8310cdd410a578f3522f82e117f64a28c491ef7723c5bbde75a34ca9f8dda6db
+    name: perl-Term-ANSIColor
+    evr: 5.01-512.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Term-Cap-1.18-511.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 31411
+    checksum: sha256:3f923815438da1f5724c7d46ce376411fb8286df38af2589eaa5dcbf297896d5
+    name: perl-Term-Cap
+    evr: 1.18-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Text-ParseWords-3.31-511.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 28965
+    checksum: sha256:7d47635bc78bac699be45a7bb7008f4d9b0a0e1f009b85934feab958264f2603
+    name: perl-Text-ParseWords
+    evr: 3.31-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Text-Tabs+Wrap-2024.001-511.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 37592
+    checksum: sha256:6701b0eee6f3ca62755aa25fe3fbcd904db3102e0bf14691edda4f0011bc5ab6
+    name: perl-Text-Tabs+Wrap
+    evr: 2024.001-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Thread-Queue-3.14-511.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 37976
+    checksum: sha256:6bab94cd3dd6389d5f0ff00f9e889a6e3164be3100b6a0cbd2150762b1b6dcd8
+    name: perl-Thread-Queue
+    evr: 3.14-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-Time-Local-1.350-511.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 68162
+    checksum: sha256:4456531d6634262f699e0da20c11300f713268be66d7c941a626cda05565f2eb
+    name: perl-Time-Local
+    evr: 2:1.350-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-URI-5.27-3.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 156491
+    checksum: sha256:57bfd3404773aa867446b9c76e3b3f68001f1502038459010d9de08272a9e1a0
+    name: perl-URI
+    evr: 5.27-3.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-constant-1.33-512.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 43675
+    checksum: sha256:9e242941c039a8dfbd6a4ab259f76f45a32b2d89b7c5a9826cd839a8ddf0d657
+    name: perl-constant
+    evr: 1.33-512.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-libnet-3.15-512.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 122088
+    checksum: sha256:48a1a6278c788e110bf05481cbdbaa238469afc4d89d2899cc72185906b8973c
+    name: perl-libnet
+    evr: 3.15-512.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-parent-0.241-512.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 39623
+    checksum: sha256:d55b7dd028bf00be16fab30225ba1ae6437bbf954f66a2b0742fa61a001f4c18
+    name: perl-parent
+    evr: 1:0.241-512.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-podlators-5.01-511.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 178806
+    checksum: sha256:0096ba21ab6be6cd5b0553768abd4c2e5386b8b1775dff7d3e97393689e410b4
+    name: perl-podlators
+    evr: 1:5.01-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-threads-2.40-511.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 153487
+    checksum: sha256:4ef9829c93dea7384b52f9a4ba2882500d7bccf544a2d239293baa93333be176
+    name: perl-threads
+    evr: 1:2.40-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/source/SRPMS/Packages/p/perl-threads-shared-1.69-511.el10.src.rpm
+    repoid: ubi-10-for-aarch64-appstream-source-rpms
+    size: 141879
+    checksum: sha256:3614a09682c30779d58f811dfb426e7afc6e017ebc70f61027bf5bd6b1ce1b36
+    name: perl-threads-shared
+    evr: 1.69-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/b/binutils-2.41-53.el10.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 27838769
+    checksum: sha256:41f8d9b683a46718ac4df3990a0c780150cf1536c1418c2eb7223c4990d65305
+    name: binutils
+    evr: 2.41-53.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/e/elfutils-0.192-6.el10_0.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 12028829
+    checksum: sha256:23001814c6e99785442def129be76028ad8b0087f00a9eeabe4a52981431cdcb
+    name: elfutils
+    evr: 0.192-6.el10_0
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/g/gcc-14.2.1-7.el10.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 93044983
+    checksum: sha256:db6c0f177b43534f8b89d8c9de1a797f87225d3dbc64d94a6be92ad4ea4cad29
+    name: gcc
+    evr: 14.2.1-7.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/g/glibc-2.39-46.el10_0.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 19604632
+    checksum: sha256:b93dac1f1c3aaf2739fad615ccf20af8351bebe4d0814a7502f83a69aca7f9b6
+    name: glibc
+    evr: 2.39-46.el10_0
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/g/groff-1.23.0-10.el10.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 7488146
+    checksum: sha256:f8ea1ed393624627a44e6b1fa87c3feda1a938ba204c86b85022bd47833392cc
+    name: groff
+    evr: 1.23.0-10.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/j/jansson-2.14-3.el10.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 461609
+    checksum: sha256:5715b494471c7d28ee7dbac67ea1b1fdb6ab711e032dab9b2a062ee9c330de20
+    name: jansson
+    evr: 2.14-3.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/l/libxcrypt-4.4.36-10.el10.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 696641
+    checksum: sha256:3eb6dab92ac6918566b6499e71c46af6d70ebe6ca121fe0504aa08ff420c6484
+    name: libxcrypt
+    evr: 4.4.36-10.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/m/make-4.4.1-9.el10.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 2393327
+    checksum: sha256:869071dec41a6dfce40b65d743ca31e30bf649ae38c6320e29eb2a2c9b19291b
+    name: make
+    evr: 1:4.4.1-9.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/n/ncurses-6.4-14.20240127.el10.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 3754389
+    checksum: sha256:bcdb7e3f20dd71395f11564f495fce3ee29d4cfdf0de7d33c374d5899359ccb8
+    name: ncurses
+    evr: 6.4-14.20240127.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/p/pkgconf-2.1.0-3.el10.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 347318
+    checksum: sha256:0303b586c85ac5a537a4497af1ca0c3a4254e20a6d67a673c7d81b2720717c5e
+    name: pkgconf
+    evr: 2.1.0-3.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/p/python-pip-23.3.2-7.el10.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 9449675
+    checksum: sha256:51f5574649698fec78ebdd6b310435c1af347622b111b5d45cc04542b7a43a7a
+    name: python-pip
+    evr: 23.3.2-7.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/p/python3.12-3.12.9-2.el10_0.3.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 20656404
+    checksum: sha256:4d2fc5ad223221185d22529ebfd6ccf888c71c9a89a2acae2beed4a8a36b0e49
+    name: python3.12
+    evr: 3.12.9-2.el10_0.3
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/v/vim-9.1.083-5.el10.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 14663463
+    checksum: sha256:5cffb74d78f0eb344804b289f55485d1d6a8304d4669840e9955d4efcd49c65d
+    name: vim
+    evr: 2:9.1.083-5.el10
+  module_metadata: []
+- arch: x86_64
+  packages:
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/a/autoconf-2.71-12.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 757991
+    checksum: sha256:a4e44268f40e103e5e4e555923c2050d3fabe24975784a68e2c2d1f654f4c85c
+    name: autoconf
+    evr: 2.71-12.el10
+    sourcerpm: autoconf-2.71-12.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/a/automake-1.16.5-20.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 723321
+    checksum: sha256:47a8e1dad5bdac47944e6bbb0ce2468590058e42448ab2912b3537cebedc483f
+    name: automake
+    evr: 1.16.5-20.el10
+    sourcerpm: automake-1.16.5-20.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/c/cmake-3.30.5-3.el10_0.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 12644241
+    checksum: sha256:71faf43514d150068cd8ecf367e6dd91f95f4d5d7d22da210e8ceb8ee4b3d94b
+    name: cmake
+    evr: 3.30.5-3.el10_0
+    sourcerpm: cmake-3.30.5-3.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/c/cmake-data-3.30.5-3.el10_0.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 2668885
+    checksum: sha256:764a9d940fdc9304828bdbd44fc53cf3686f83e0f0956d25f2a6a1fcb0dd6112
+    name: cmake-data
+    evr: 3.30.5-3.el10_0
+    sourcerpm: cmake-3.30.5-3.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/c/cmake-filesystem-3.30.5-3.el10_0.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 24113
+    checksum: sha256:672cc5bccd6994f5359bfdb4df5842a6134565c6e5a07654b48c6bf31edf2885
+    name: cmake-filesystem
+    evr: 3.30.5-3.el10_0
+    sourcerpm: cmake-3.30.5-3.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/c/cpp-14.2.1-7.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 13001552
+    checksum: sha256:2dc0db7d7a936669a2a6fc0218d8cb3e6ac287ba5f5edca0f7a31b51f4ef4bb0
+    name: cpp
+    evr: 14.2.1-7.el10
+    sourcerpm: gcc-14.2.1-7.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/e/emacs-filesystem-29.4-10.el10_0.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 10973
+    checksum: sha256:094e71fe509ea688d180c0185d3cda2c0cc20c7504a98488c5b9d0ce5d59229e
+    name: emacs-filesystem
+    evr: 1:29.4-10.el10_0
+    sourcerpm: emacs-29.4-10.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/gcc-14.2.1-7.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 38918854
+    checksum: sha256:ce7a6fc005ced0f52d19ae3e0fffda40f3c94b7fab5493aab37a1c6903c85387
+    name: gcc
+    evr: 14.2.1-7.el10
+    sourcerpm: gcc-14.2.1-7.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/gcc-c++-14.2.1-7.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 15351994
+    checksum: sha256:6b8a5c964f36af68c2098a5db74520c711a5ac7cd36be6bd0fecf45e980f2ff1
+    name: gcc-c++
+    evr: 14.2.1-7.el10
+    sourcerpm: gcc-14.2.1-7.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/g/glibc-devel-2.39-46.el10_0.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 622284
+    checksum: sha256:603bb9aae81a38d95660d006d28e8a375ddce077fc1f20340f1227ca5a5b5968
+    name: glibc-devel
+    evr: 2.39-46.el10_0
+    sourcerpm: glibc-2.39-46.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/k/kernel-headers-6.12.0-55.38.1.el10_0.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 2458837
+    checksum: sha256:c1968f9196998fa3f8eb731a5133c96e50771837d9b1445cc442c46ee708c3b5
+    name: kernel-headers
+    evr: 6.12.0-55.38.1.el10_0
+    sourcerpm: kernel-6.12.0-55.38.1.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/l/libmpc-1.3.1-7.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 75330
+    checksum: sha256:0ffe6cc4aa8936e1ed0d807c8bb059a864aa5cb687cde85f211f3d050a45a1a2
+    name: libmpc
+    evr: 1.3.1-7.el10
+    sourcerpm: libmpc-1.3.1-7.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/l/libstdc++-devel-14.2.1-7.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 2974403
+    checksum: sha256:d90ada0d309334849186b3228b96b9232493457373c2ebebb4f2b496be425c63
+    name: libstdc++-devel
+    evr: 14.2.1-7.el10
+    sourcerpm: gcc-14.2.1-7.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/l/libtool-2.4.7-13.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 617270
+    checksum: sha256:0be1d6a69b6c5e16547e3f5d8b66446618e511c02be44084063628d8751b79be
+    name: libtool
+    evr: 2.4.7-13.el10
+    sourcerpm: libtool-2.4.7-13.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/l/libuv-1.51.0-1.el10_0.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 268507
+    checksum: sha256:a789e70791d038e7002a9921dea74006110f4a156376a80b73fabb427f02bba0
+    name: libuv
+    evr: 1:1.51.0-1.el10_0
+    sourcerpm: libuv-1.51.0-1.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/l/libxcrypt-devel-4.4.36-10.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 34028
+    checksum: sha256:5e98ac0095da4e23b8a7b0dfc8d6fc97b0fa0d6c5d7bb0d70fe1dbf97ae64eb6
+    name: libxcrypt-devel
+    evr: 4.4.36-10.el10
+    sourcerpm: libxcrypt-4.4.36-10.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/m/m4-1.4.19-11.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 316657
+    checksum: sha256:d65b945ffee05c0d6dcae6da23e12bd95bd9e2a378979927d42a25b77d1e323d
+    name: m4
+    evr: 1.4.19-11.el10
+    sourcerpm: m4-1.4.19-11.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-AutoLoader-5.74-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 22487
+    checksum: sha256:3adf5d0aea219502bc653e3ea9d1fafe4a918e1037a0fb5dfba66d46332b79ff
+    name: perl-AutoLoader
+    evr: 5.74-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-B-1.89-512.2.el10_0.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 182303
+    checksum: sha256:3498bc9bfbc115339fa7656a048804d2bb2cb94603eae20579d61325bc5f76f0
+    name: perl-B
+    evr: 1.89-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Carp-1.54-511.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 32152
+    checksum: sha256:e33d8c709b3dbb274aaafcfe4226a7f4b3b134554a08ba16140dda9368f0655e
+    name: perl-Carp
+    evr: 1.54-511.el10
+    sourcerpm: perl-Carp-1.54-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Class-Struct-0.68-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 23329
+    checksum: sha256:ddd41baecacfec46ed07973db48326a7ebf483dcc6ca2b10b049350202b629c4
+    name: perl-Class-Struct
+    evr: 0.68-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Data-Dumper-2.189-512.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 61309
+    checksum: sha256:12f7afba0d8e2fdca00a7a391b9c536026e8c8e7ca044b42a434917a1caf56a3
+    name: perl-Data-Dumper
+    evr: 2.189-512.el10
+    sourcerpm: perl-Data-Dumper-2.189-512.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Digest-1.20-511.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 28853
+    checksum: sha256:f3fc3d8bc266271194c9c22ef75fee991dc188855dae762f8a0dde140d1ae3b3
+    name: perl-Digest
+    evr: 1.20-511.el10
+    sourcerpm: perl-Digest-1.20-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Digest-MD5-2.59-6.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 40871
+    checksum: sha256:e71faadc86b93185a2c41fb80f54ab4d407b85eb011013c5d31079d7aff8cc30
+    name: perl-Digest-MD5
+    evr: 2.59-6.el10
+    sourcerpm: perl-Digest-MD5-2.59-6.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-DynaLoader-1.56-512.2.el10_0.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 27388
+    checksum: sha256:555e30ab2d2404338ace142d45f1356a3df0edcef144b64bae767804854ea6a2
+    name: perl-DynaLoader
+    evr: 1.56-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Encode-3.21-511.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 1120252
+    checksum: sha256:9bb023e78910e4a88076d9cef63094fbfec89dfc4d7dd2e8195288ed5f8cfe3d
+    name: perl-Encode
+    evr: 4:3.21-511.el10
+    sourcerpm: perl-Encode-3.21-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Errno-1.38-512.2.el10_0.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 16022
+    checksum: sha256:abc756c019b587b027bc05e4dc186769183b89b4d09cae0128c5ed59c392b0c0
+    name: perl-Errno
+    evr: 1.38-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Exporter-5.78-511.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 34406
+    checksum: sha256:7717ade5f90dab98aea4217afdc0ffff8971ddc79a1ba34e133d4dd719e7f499
+    name: perl-Exporter
+    evr: 5.78-511.el10
+    sourcerpm: perl-Exporter-5.78-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Fcntl-1.18-512.2.el10_0.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 31237
+    checksum: sha256:d09c7fbc0e8fd2f14a89a06db601849d62ae265ad5f16a8a0b1031595b6b6ddf
+    name: perl-Fcntl
+    evr: 1.18-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-File-Basename-2.86-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 18308
+    checksum: sha256:d88970e5564011deb70fc23854ee947fd99c5a9432b0698c986c1ceb50697bc9
+    name: perl-File-Basename
+    evr: 2.86-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-File-Compare-1.100.800-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 14307
+    checksum: sha256:662af4e9ff3c9fe7aa1a71cf34a3e97a2425a7d9c116bbdc79a189a275c57558
+    name: perl-File-Compare
+    evr: 1.100.800-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-File-Copy-2.41-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 21339
+    checksum: sha256:05e4ff380d0ab8ddacc058210e70ffc3036a74afaa86301c412ff6b5fa08069f
+    name: perl-File-Copy
+    evr: 2.41-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-File-Find-1.44-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 26682
+    checksum: sha256:a608d0da545e4f04f4c70c71a152a2104acf289c03a4f3daa3226bd857cefe00
+    name: perl-File-Find
+    evr: 1.44-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-File-Path-2.18-511.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 38358
+    checksum: sha256:deaececfd936dbaa9854f6a84aa1df2715fa299218f79917cff506cca5e381b5
+    name: perl-File-Path
+    evr: 2.18-511.el10
+    sourcerpm: perl-File-Path-2.18-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-File-Temp-0.231.100-512.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 64128
+    checksum: sha256:d7cec8ac7e8a4fe82d09fb3f5fcddc7723b41b0baef680a250ae0f5c27f3709c
+    name: perl-File-Temp
+    evr: 1:0.231.100-512.el10
+    sourcerpm: perl-File-Temp-0.231.100-512.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-File-stat-1.14-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 18196
+    checksum: sha256:b3cf1e12c99db5efe270c1b3c0f1bc476c11ce8767c546ebb330c9e2913cde99
+    name: perl-File-stat
+    evr: 1.14-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-FileHandle-2.05-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 16609
+    checksum: sha256:35e8eba7fb360961b2e6851e89a882f13237de7eea29e62b5c607f56d6453fa7
+    name: perl-FileHandle
+    evr: 2.05-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Getopt-Long-2.58-3.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 69925
+    checksum: sha256:18bcc4a23330f281c9d882843d9a552aefea14012a4a5a71896a646e94f87bd6
+    name: perl-Getopt-Long
+    evr: 1:2.58-3.el10
+    sourcerpm: perl-Getopt-Long-2.58-3.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Getopt-Std-1.14-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 16805
+    checksum: sha256:ed4c349c5eec1c88418ce923908d6084ce4bfc22825c02aab4c0cf77b7f27bf5
+    name: perl-Getopt-Std
+    evr: 1.14-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-HTTP-Tiny-0.088-512.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 61006
+    checksum: sha256:aaba92b1d9a41f453d92c4a37c236331595556d8b1ef3ba27efe79191b2ee348
+    name: perl-HTTP-Tiny
+    evr: 0.088-512.el10
+    sourcerpm: perl-HTTP-Tiny-0.088-512.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-IO-1.55-512.2.el10_0.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 82592
+    checksum: sha256:564e49789131c4e7111f2855d40a44db902cf5cb6867aa72ccc515b091ee793e
+    name: perl-IO
+    evr: 1.55-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-IO-Socket-IP-0.42-512.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 46270
+    checksum: sha256:fc53776bb07d9a12c61b2e2160abda314f0fb3e3bdccbeedc5d186a9bb9bf162
+    name: perl-IO-Socket-IP
+    evr: 0.42-512.el10
+    sourcerpm: perl-IO-Socket-IP-0.42-512.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-IO-Socket-SSL-2.085-3.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 236244
+    checksum: sha256:f78f083f60a73ca447d6727d11cd2182de85acc787369f378e6b1067dbe94eba
+    name: perl-IO-Socket-SSL
+    evr: 2.085-3.el10
+    sourcerpm: perl-IO-Socket-SSL-2.085-3.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-IPC-Open3-1.22-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 23118
+    checksum: sha256:5e90fee835d98079d15ccda622084965b94f7ca44a17c511b3573743f6b37d07
+    name: perl-IPC-Open3
+    evr: 1.22-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-MIME-Base64-3.16-511.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 34915
+    checksum: sha256:b42ad237a9243106c919cfd59fe863b78912c6d49f7d7b7afa649b02550fac07
+    name: perl-MIME-Base64
+    evr: 3.16-511.el10
+    sourcerpm: perl-MIME-Base64-3.16-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Mozilla-CA-20231213-5.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 16659
+    checksum: sha256:c73ab5645016c9965737ee0871cd91ca898ed6220e63c270d852b015f24e1ec6
+    name: perl-Mozilla-CA
+    evr: 20231213-5.el10
+    sourcerpm: perl-Mozilla-CA-20231213-5.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-NDBM_File-1.17-512.2.el10_0.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 23810
+    checksum: sha256:448b3f9668f29575e455be7d310a6d5030716c0f1f996e8bb26065fee270d826
+    name: perl-NDBM_File
+    evr: 1.17-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Net-SSLeay-1.94-7.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 394009
+    checksum: sha256:37c369f7bf02b614b2d9c1c13456b27283fdd0f6841b41c211a07a1b52a5df5a
+    name: perl-Net-SSLeay
+    evr: 1.94-7.el10
+    sourcerpm: perl-Net-SSLeay-1.94-7.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-POSIX-2.20-512.2.el10_0.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 99788
+    checksum: sha256:5ecb25caa7ff8df8c7ba0e6f99aa46f3701fe0092dd406c265b0f5a6057be2d6
+    name: perl-POSIX
+    evr: 2.20-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-PathTools-3.91-512.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 91403
+    checksum: sha256:c32a4dfcd0782cbcd8560d4d5c19df5cea108d818d55461f377422f05bdd7c7d
+    name: perl-PathTools
+    evr: 3.91-512.el10
+    sourcerpm: perl-PathTools-3.91-512.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Pod-Escapes-1.07-511.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 22645
+    checksum: sha256:c200e23d737f4f08e231c082ba9efa1151c142b95c2e93668a861ec6e8af6387
+    name: perl-Pod-Escapes
+    evr: 1:1.07-511.el10
+    sourcerpm: perl-Pod-Escapes-1.07-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Pod-Perldoc-3.28.01-512.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 90523
+    checksum: sha256:a58c465c213515cfde8645985bbe1381d2d705c0da208a8629d292288247c186
+    name: perl-Pod-Perldoc
+    evr: 3.28.01-512.el10
+    sourcerpm: perl-Pod-Perldoc-3.28.01-512.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Pod-Simple-3.45-511.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 227878
+    checksum: sha256:14a770a6482afb5d6e59aeb6d9243018fbed2a775f584f1d5aad8bf57436419e
+    name: perl-Pod-Simple
+    evr: 1:3.45-511.el10
+    sourcerpm: perl-Pod-Simple-3.45-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Pod-Usage-2.03-511.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 44178
+    checksum: sha256:526d436304ad58ac2ae714211b4e633ff1dfa5f481c4669c4b3aac36345c3069
+    name: perl-Pod-Usage
+    evr: 4:2.03-511.el10
+    sourcerpm: perl-Pod-Usage-2.03-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Scalar-List-Utils-1.63-511.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 80199
+    checksum: sha256:0c49a699f11160173f7f96c864d64a05b0bed2ea6a6ec090aef3c3914de405dc
+    name: perl-Scalar-List-Utils
+    evr: 5:1.63-511.el10
+    sourcerpm: perl-Scalar-List-Utils-1.63-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-SelectSaver-1.02-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 12745
+    checksum: sha256:230fffbfb3a30a6015c4393db819ab32438b07eeb1d9d77c9ff9e5040104da7b
+    name: perl-SelectSaver
+    evr: 1.02-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Socket-2.038-511.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 60108
+    checksum: sha256:a0cabaab2498a22f30eb695efc836a0245907823487c07993236c4f725569a3b
+    name: perl-Socket
+    evr: 4:2.038-511.el10
+    sourcerpm: perl-Socket-2.038-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Storable-3.32-511.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 103981
+    checksum: sha256:c1606e0986462e8dee953955f864045b84e4efc568333c26e5bb2ab9a5102ae1
+    name: perl-Storable
+    evr: 1:3.32-511.el10
+    sourcerpm: perl-Storable-3.32-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Symbol-1.09-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 15287
+    checksum: sha256:f0689e090f5a7e58b22516fe6b3fbb0039a4be5113e7dbdcc3e9a8a668a17c8a
+    name: perl-Symbol
+    evr: 1.09-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Term-ANSIColor-5.01-512.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 52067
+    checksum: sha256:1911e024055c4912acf9cb7b36dcafcaaf9011280baf0fb57f8c0f0557f1ee7a
+    name: perl-Term-ANSIColor
+    evr: 5.01-512.el10
+    sourcerpm: perl-Term-ANSIColor-5.01-512.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Term-Cap-1.18-511.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 25395
+    checksum: sha256:1a74bbcf53f340c2db848c898d6a1eccb296503576bd803be46716a3f2d07f05
+    name: perl-Term-Cap
+    evr: 1.18-511.el10
+    sourcerpm: perl-Term-Cap-1.18-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Text-ParseWords-3.31-511.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 19126
+    checksum: sha256:1888de997708159ded07c0a55ea8b843ca8f8b2a6499d7b7841969ac36825ca5
+    name: perl-Text-ParseWords
+    evr: 3.31-511.el10
+    sourcerpm: perl-Text-ParseWords-3.31-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Text-Tabs+Wrap-2024.001-511.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 25047
+    checksum: sha256:939259f36c6068e64c071f6b9904e8013330a06ba7c07569a8db47723afdfeaa
+    name: perl-Text-Tabs+Wrap
+    evr: 2024.001-511.el10
+    sourcerpm: perl-Text-Tabs+Wrap-2024.001-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Thread-Queue-3.14-511.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 24871
+    checksum: sha256:a59b8e63eece83314001a522a88c2f5d33ce306b7381653fa7fa7461805a1b14
+    name: perl-Thread-Queue
+    evr: 3.14-511.el10
+    sourcerpm: perl-Thread-Queue-3.14-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-Time-Local-1.350-511.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 38522
+    checksum: sha256:bc30eb0596ae24503e5baf578b84122b68e3ca8d012562a73406d4afdabfbd6b
+    name: perl-Time-Local
+    evr: 2:1.350-511.el10
+    sourcerpm: perl-Time-Local-1.350-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-URI-5.27-3.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 140970
+    checksum: sha256:27d79250ed875e4700f8e10334e670dacb6692ea3f60f225924d238a015dd4c5
+    name: perl-URI
+    evr: 5.27-3.el10
+    sourcerpm: perl-URI-5.27-3.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-base-2.27-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 17341
+    checksum: sha256:287ea390eee501bd5a8f615589df285926eb7986c2384728bee729fbd7117bea
+    name: perl-base
+    evr: 2.27-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-constant-1.33-512.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 26066
+    checksum: sha256:2004a0ea190e5bf30a12dae628333d4f31bf89c1611ae4283c77fcdadc921f07
+    name: perl-constant
+    evr: 1.33-512.el10
+    sourcerpm: perl-constant-1.33-512.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-if-0.61.000-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 15075
+    checksum: sha256:54ad6569e062d15cd55f84dab92b0283735a4e9ec9adc7ff14555705066f09d1
+    name: perl-if
+    evr: 0.61.000-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-interpreter-5.40.2-512.2.el10_0.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 74653
+    checksum: sha256:9534bd1ab99ae2656b3033e80cf779f6e000e71cb2b420ac56fcf21d2e5362d7
+    name: perl-interpreter
+    evr: 4:5.40.2-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-libnet-3.15-512.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 134460
+    checksum: sha256:328e9e9c9c216a2bda6f205ff4637754914a6a21cb9fb792c6c3e7dd8adf8bde
+    name: perl-libnet
+    evr: 3.15-512.el10
+    sourcerpm: perl-libnet-3.15-512.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-libs-5.40.2-512.2.el10_0.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 2513332
+    checksum: sha256:f9a10f985ae25572388de77da570960d1b200ac1d0e61ff17255a9892ef5330c
+    name: perl-libs
+    evr: 4:5.40.2-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-locale-1.12-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 14690
+    checksum: sha256:20d56c81a8673dd9dbf294733196197fb8f900b153b88f802dd9bc85e0bd2a6d
+    name: perl-locale
+    evr: 1.12-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-mro-1.29-512.2.el10_0.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 31503
+    checksum: sha256:1dbfc0656bbd7a8f4b167bc76dde1af8ff1b471b346110a83874ff570a7b8927
+    name: perl-mro
+    evr: 1.29-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-overload-1.37-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 47373
+    checksum: sha256:516e303994e70249739c7375ede3f2622831b816a0762e9147dbb2f030d43fc9
+    name: perl-overload
+    evr: 1.37-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-overloading-0.02-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 13955
+    checksum: sha256:20d3c52eaea4dc758eb0a84ce26ae1d0cc3b556f64d9accbdfd60640cad8b435
+    name: perl-overloading
+    evr: 0.02-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-parent-0.241-512.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 17274
+    checksum: sha256:f1f3a1a07d86b752c46d96da1ef18e2243732c6354c9a3fd1d17a7e224031d5f
+    name: perl-parent
+    evr: 1:0.241-512.el10
+    sourcerpm: perl-parent-0.241-512.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-podlators-5.01-511.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 130744
+    checksum: sha256:6b8001129818f1f4615a4704e679d380b736ae7333a837ba567967660320a6b2
+    name: perl-podlators
+    evr: 1:5.01-511.el10
+    sourcerpm: perl-podlators-5.01-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-threads-2.40-511.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 63350
+    checksum: sha256:801067dd51ea3f6a81020e84cd3f6e469fd68060526f3a4e42143c8074e2026a
+    name: perl-threads
+    evr: 1:2.40-511.el10
+    sourcerpm: perl-threads-2.40-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-threads-shared-1.69-511.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 49989
+    checksum: sha256:722670920d53cafb2c3624d96b6b3221442f2efe014ead681957e8d36db0947a
+    name: perl-threads-shared
+    evr: 1.69-511.el10
+    sourcerpm: perl-threads-shared-1.69-511.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/perl-vars-1.05-512.2.el10_0.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 14049
+    checksum: sha256:12d8f33c30ae5907ea1510b5c415b66a0a9ed2c02680fc5b68d6145dc5a2d3b4
+    name: perl-vars
+    evr: 1.05-512.2.el10_0
+    sourcerpm: perl-5.40.2-512.2.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/python3-devel-3.12.9-2.el10_0.3.x86_64.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 336597
+    checksum: sha256:1d5461d55806ef6306d2f53983f39dc7af4e68ecb51ed251e04dd946af34a42c
+    name: python3-devel
+    evr: 3.12.9-2.el10_0.3
+    sourcerpm: python3.12-3.12.9-2.el10_0.3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/python3-pip-23.3.2-7.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 3397252
+    checksum: sha256:4421f205888ae7297aaa6cd49c36cf4aaeb271401ff939c6c671119530f17e1c
+    name: python3-pip
+    evr: 23.3.2-7.el10
+    sourcerpm: python-pip-23.3.2-7.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/b/binutils-2.41-53.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 6725023
+    checksum: sha256:8adc399d62a0d75d5b08f3af39fd83ddbd9bba4f2a2737a6b8c151cf5fbbb873
+    name: binutils
+    evr: 2.41-53.el10
+    sourcerpm: binutils-2.41-53.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/b/binutils-gold-2.41-53.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 818006
+    checksum: sha256:ad764462de3d673bc1078961f0d22f572710ff43add9170e718e124a51ac38c4
+    name: binutils-gold
+    evr: 2.41-53.el10
+    sourcerpm: binutils-2.41-53.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/e/elfutils-debuginfod-client-0.192-6.el10_0.x86_64.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 50849
+    checksum: sha256:353d4b50f64516bd41cd7d3de8380930d7eef3c499797b93a4812c43746925d7
+    name: elfutils-debuginfod-client
+    evr: 0.192-6.el10_0
+    sourcerpm: elfutils-0.192-6.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/g/groff-base-1.23.0-10.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 1182753
+    checksum: sha256:fe7aaba08cf90b86523b7435aa4caaf08942ec82b04129e44435a3013555c6b3
+    name: groff-base
+    evr: 1.23.0-10.el10
+    sourcerpm: groff-1.23.0-10.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/j/jansson-2.14-3.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 49616
+    checksum: sha256:b5d6eeea14961f64ece8b3bbefeb53a61424822ccbaedb833f7fc7e50f6707c5
+    name: jansson
+    evr: 2.14-3.el10
+    sourcerpm: jansson-2.14-3.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/l/libpkgconf-2.1.0-3.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 41667
+    checksum: sha256:3c771e6212564874eb7e6200f22cb2e05265e7319984590c0f4de3eb5733b75f
+    name: libpkgconf
+    evr: 2.1.0-3.el10
+    sourcerpm: pkgconf-2.1.0-3.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/m/make-4.4.1-9.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 605276
+    checksum: sha256:1c7b61c065106c0eb3a958e55ffbe37734aebcf440b0c36435ca7eb41b8e0110
+    name: make
+    evr: 1:4.4.1-9.el10
+    sourcerpm: make-4.4.1-9.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/n/ncurses-6.4-14.20240127.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 437617
+    checksum: sha256:72771a1c49eb4ccf6c8b5c92ca1617ea2e32fce672ff62875222c7cce2c76d56
+    name: ncurses
+    evr: 6.4-14.20240127.el10
+    sourcerpm: ncurses-6.4-14.20240127.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/p/pkgconf-2.1.0-3.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 49544
+    checksum: sha256:63c965654dfd260d755bd36bdb19ced0036aa4c1e2b64d726c95fad98b2dc041
+    name: pkgconf
+    evr: 2.1.0-3.el10
+    sourcerpm: pkgconf-2.1.0-3.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/p/pkgconf-m4-2.1.0-3.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 15861
+    checksum: sha256:f6a99c6e64b9358a0b4db60e4fb2b5c858eb0487a504690e80d1b84b9d044995
+    name: pkgconf-m4
+    evr: 2.1.0-3.el10
+    sourcerpm: pkgconf-2.1.0-3.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/p/pkgconf-pkg-config-2.1.0-3.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 12216
+    checksum: sha256:b90a31630640ca9a05ba842032ccbe7ae786318bb808ffb49f252acdb1419235
+    name: pkgconf-pkg-config
+    evr: 2.1.0-3.el10
+    sourcerpm: pkgconf-2.1.0-3.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/v/vim-filesystem-9.1.083-5.el10.noarch.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 23276
+    checksum: sha256:18242b106e6ab191aa2e83115d2008482b571e291a36275eb55665135a279bf0
+    name: vim-filesystem
+    evr: 2:9.1.083-5.el10
+    sourcerpm: vim-9.1.083-5.el10.src.rpm
+  source:
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/a/autoconf-2.71-12.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 1341794
+    checksum: sha256:f502f2a09ccf8425d50c2ffd1e050847d6e331e7649ac1f977fae59f95e87ce7
+    name: autoconf
+    evr: 2.71-12.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/a/automake-1.16.5-20.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 1676125
+    checksum: sha256:f7b484be8fb19df21c23bd1a0809e8d22aabef26a1ea2354dc46ba8ae62a1077
+    name: automake
+    evr: 1.16.5-20.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/c/cmake-3.30.5-3.el10_0.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 11571840
+    checksum: sha256:96b6d58c6103fb79a29ee993d9a8f3b007fda33a451082ac2945e02360c71086
+    name: cmake
+    evr: 3.30.5-3.el10_0
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/e/emacs-29.4-10.el10_0.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 52318431
+    checksum: sha256:6f5fc56347d1ffff63e53b669496a192a6e17f7cd2ededbaa1672ab989d9053a
+    name: emacs
+    evr: 1:29.4-10.el10_0
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/l/libmpc-1.3.1-7.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 796515
+    checksum: sha256:252e2d3c9284f3dbcb30509793f68c2830297e3152882e2d041b3a029eeae0d9
+    name: libmpc
+    evr: 1.3.1-7.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/l/libtool-2.4.7-13.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 1087633
+    checksum: sha256:45e4cf69f9df99a8bedbaa123eaf04915401665339c877c7c7f1ea66126d1fbb
+    name: libtool
+    evr: 2.4.7-13.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/l/libuv-1.51.0-1.el10_0.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 1387473
+    checksum: sha256:7b9bf8f2800d3c666cadc21b42e8c00966b96db39100c896d7638a2e7be8e4ac
+    name: libuv
+    evr: 1:1.51.0-1.el10_0
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/m/m4-1.4.19-11.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 1688868
+    checksum: sha256:0a776536b9a2397d905ff37e9c07e7f34fe0fd9f950973814bef59598b81030d
+    name: m4
+    evr: 1.4.19-11.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-5.40.2-512.2.el10_0.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 14303975
+    checksum: sha256:e3c6c5e07b6e2d189d6a0b3968ce49440daab0c8b375510000ce92683fa1c4d7
+    name: perl
+    evr: 4:5.40.2-512.2.el10_0
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Carp-1.54-511.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 53111
+    checksum: sha256:7e9d71a364138b198618e9ff1ac657c20dc1dd2d5eff53c0c4075d7201044691
+    name: perl-Carp
+    evr: 1.54-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Data-Dumper-2.189-512.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 206667
+    checksum: sha256:485c69a426815f78568cca1d70cea846e315862cae451217645cdeb2939d7569
+    name: perl-Data-Dumper
+    evr: 2.189-512.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Digest-1.20-511.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 32814
+    checksum: sha256:a1152b45a21c4b9eca0c5e943bcdefc54c0092489837b9cc7bb3ba873268dedd
+    name: perl-Digest
+    evr: 1.20-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Digest-MD5-2.59-6.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 69728
+    checksum: sha256:7c6ecba02549b8e8b0c5b099a07e3603514595ed7817b5626f146ad5fd174ade
+    name: perl-Digest-MD5
+    evr: 2.59-6.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Encode-3.21-511.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 1949248
+    checksum: sha256:43edad9bd45f0ef7a409cfcae62c32bbed6184995ae7e6d03fa2a858d08ac62f
+    name: perl-Encode
+    evr: 4:3.21-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Exporter-5.78-511.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 40485
+    checksum: sha256:48d9bfaa76aec9ff29ce837592251a6812e9e827658c280803e70db2fe189891
+    name: perl-Exporter
+    evr: 5.78-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-File-Path-2.18-511.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 53930
+    checksum: sha256:2381a129639c23a57c8bc84487c7ae906318ef9cdf02e7128308b3a773a702ca
+    name: perl-File-Path
+    evr: 2.18-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-File-Temp-0.231.100-512.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 100745
+    checksum: sha256:0f1ea4379356621c2ca25dfb5bc480a2b65c980891adfe704d9a4b8d1ffad6ea
+    name: perl-File-Temp
+    evr: 1:0.231.100-512.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Getopt-Long-2.58-3.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 68825
+    checksum: sha256:98e5017e27b148d24e75454347f0c7f500f1b94bd1e1573492bedb8571971a3d
+    name: perl-Getopt-Long
+    evr: 1:2.58-3.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-HTTP-Tiny-0.088-512.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 105417
+    checksum: sha256:7f42c77779aad726bf828826fca51d3fe02d252f31677e0c4960e83e438240ff
+    name: perl-HTTP-Tiny
+    evr: 0.088-512.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-IO-Socket-IP-0.42-512.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 72799
+    checksum: sha256:478bb971c9be65b6bb52f1763c36c6b108fe6ee03170b227b7675c9e25e82f42
+    name: perl-IO-Socket-IP
+    evr: 0.42-512.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-IO-Socket-SSL-2.085-3.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 387148
+    checksum: sha256:0ff797ab18f97e8842dbedbfb181d87d14f81ffab9cde894a13de1c9bc406de6
+    name: perl-IO-Socket-SSL
+    evr: 2.085-3.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-MIME-Base64-3.16-511.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 53327
+    checksum: sha256:eec3b33bcec963af3a9d5864096eb7319fc03e05d7469162018ad69693c52d30
+    name: perl-MIME-Base64
+    evr: 3.16-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Mozilla-CA-20231213-5.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 171588
+    checksum: sha256:f11fbe7b3efdad16aeb9c72ad80733d4099bb5fa6b591d22628918fa1227b5c4
+    name: perl-Mozilla-CA
+    evr: 20231213-5.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Net-SSLeay-1.94-7.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 747337
+    checksum: sha256:d857211b4b2634f46b20fa6ac1363a423ef6e4cf2e98317aa70068adfaee7efe
+    name: perl-Net-SSLeay
+    evr: 1.94-7.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-PathTools-3.91-512.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 165210
+    checksum: sha256:c7db9d830d3160fc29ef3bd258bf35dc7771a2fde1a3ec746f2d4bd4e4da4b1e
+    name: perl-PathTools
+    evr: 3.91-512.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Pod-Escapes-1.07-511.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 30065
+    checksum: sha256:54a7762532a3c826bad9bb055ebd00c9cf574698a8578715594ba0f1dea074b0
+    name: perl-Pod-Escapes
+    evr: 1:1.07-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Pod-Perldoc-3.28.01-512.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 241641
+    checksum: sha256:96d07f7050c151d9864b296c6c38524d2b51063a5d6ad7aa4d6d25cfc3fc19d8
+    name: perl-Pod-Perldoc
+    evr: 3.28.01-512.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Pod-Simple-3.45-511.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 328417
+    checksum: sha256:82c8b599d5cadd0cb35cf400f04776f3a6156b5766591223df818bdec7810f69
+    name: perl-Pod-Simple
+    evr: 1:3.45-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Pod-Usage-2.03-511.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 105854
+    checksum: sha256:aae174180cd1997f803f68b3d4a649fad43627adee752d910a05253d988a7506
+    name: perl-Pod-Usage
+    evr: 4:2.03-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Scalar-List-Utils-1.63-511.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 208183
+    checksum: sha256:10c36770dc391f0e0fb0b013ac566bc6e78de3d8dd156427aa896377edf7bb28
+    name: perl-Scalar-List-Utils
+    evr: 5:1.63-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Socket-2.038-511.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 74722
+    checksum: sha256:7cc6d1178c77245cd503ec98c1b9b6b952109d63690586eafe53b4b5dc5f718d
+    name: perl-Socket
+    evr: 4:2.038-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Storable-3.32-511.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 286521
+    checksum: sha256:c1483749ad9636ab5a6c311186084cdeba6af53db9eccdf315a5bed9f70d190b
+    name: perl-Storable
+    evr: 1:3.32-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Term-ANSIColor-5.01-512.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 79895
+    checksum: sha256:8310cdd410a578f3522f82e117f64a28c491ef7723c5bbde75a34ca9f8dda6db
+    name: perl-Term-ANSIColor
+    evr: 5.01-512.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Term-Cap-1.18-511.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 31411
+    checksum: sha256:3f923815438da1f5724c7d46ce376411fb8286df38af2589eaa5dcbf297896d5
+    name: perl-Term-Cap
+    evr: 1.18-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Text-ParseWords-3.31-511.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 28965
+    checksum: sha256:7d47635bc78bac699be45a7bb7008f4d9b0a0e1f009b85934feab958264f2603
+    name: perl-Text-ParseWords
+    evr: 3.31-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Text-Tabs+Wrap-2024.001-511.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 37592
+    checksum: sha256:6701b0eee6f3ca62755aa25fe3fbcd904db3102e0bf14691edda4f0011bc5ab6
+    name: perl-Text-Tabs+Wrap
+    evr: 2024.001-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Thread-Queue-3.14-511.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 37976
+    checksum: sha256:6bab94cd3dd6389d5f0ff00f9e889a6e3164be3100b6a0cbd2150762b1b6dcd8
+    name: perl-Thread-Queue
+    evr: 3.14-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-Time-Local-1.350-511.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 68162
+    checksum: sha256:4456531d6634262f699e0da20c11300f713268be66d7c941a626cda05565f2eb
+    name: perl-Time-Local
+    evr: 2:1.350-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-URI-5.27-3.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 156491
+    checksum: sha256:57bfd3404773aa867446b9c76e3b3f68001f1502038459010d9de08272a9e1a0
+    name: perl-URI
+    evr: 5.27-3.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-constant-1.33-512.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 43675
+    checksum: sha256:9e242941c039a8dfbd6a4ab259f76f45a32b2d89b7c5a9826cd839a8ddf0d657
+    name: perl-constant
+    evr: 1.33-512.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-libnet-3.15-512.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 122088
+    checksum: sha256:48a1a6278c788e110bf05481cbdbaa238469afc4d89d2899cc72185906b8973c
+    name: perl-libnet
+    evr: 3.15-512.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-parent-0.241-512.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 39623
+    checksum: sha256:d55b7dd028bf00be16fab30225ba1ae6437bbf954f66a2b0742fa61a001f4c18
+    name: perl-parent
+    evr: 1:0.241-512.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-podlators-5.01-511.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 178806
+    checksum: sha256:0096ba21ab6be6cd5b0553768abd4c2e5386b8b1775dff7d3e97393689e410b4
+    name: perl-podlators
+    evr: 1:5.01-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-threads-2.40-511.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 153487
+    checksum: sha256:4ef9829c93dea7384b52f9a4ba2882500d7bccf544a2d239293baa93333be176
+    name: perl-threads
+    evr: 1:2.40-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/source/SRPMS/Packages/p/perl-threads-shared-1.69-511.el10.src.rpm
+    repoid: ubi-10-for-x86_64-appstream-source-rpms
+    size: 141879
+    checksum: sha256:3614a09682c30779d58f811dfb426e7afc6e017ebc70f61027bf5bd6b1ce1b36
+    name: perl-threads-shared
+    evr: 1.69-511.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/b/binutils-2.41-53.el10.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 27838769
+    checksum: sha256:41f8d9b683a46718ac4df3990a0c780150cf1536c1418c2eb7223c4990d65305
+    name: binutils
+    evr: 2.41-53.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/e/elfutils-0.192-6.el10_0.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 12028829
+    checksum: sha256:23001814c6e99785442def129be76028ad8b0087f00a9eeabe4a52981431cdcb
+    name: elfutils
+    evr: 0.192-6.el10_0
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/g/gcc-14.2.1-7.el10.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 93044983
+    checksum: sha256:db6c0f177b43534f8b89d8c9de1a797f87225d3dbc64d94a6be92ad4ea4cad29
+    name: gcc
+    evr: 14.2.1-7.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/g/glibc-2.39-46.el10_0.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 19604632
+    checksum: sha256:b93dac1f1c3aaf2739fad615ccf20af8351bebe4d0814a7502f83a69aca7f9b6
+    name: glibc
+    evr: 2.39-46.el10_0
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/g/groff-1.23.0-10.el10.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 7488146
+    checksum: sha256:f8ea1ed393624627a44e6b1fa87c3feda1a938ba204c86b85022bd47833392cc
+    name: groff
+    evr: 1.23.0-10.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/j/jansson-2.14-3.el10.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 461609
+    checksum: sha256:5715b494471c7d28ee7dbac67ea1b1fdb6ab711e032dab9b2a062ee9c330de20
+    name: jansson
+    evr: 2.14-3.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/l/libxcrypt-4.4.36-10.el10.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 696641
+    checksum: sha256:3eb6dab92ac6918566b6499e71c46af6d70ebe6ca121fe0504aa08ff420c6484
+    name: libxcrypt
+    evr: 4.4.36-10.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/m/make-4.4.1-9.el10.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 2393327
+    checksum: sha256:869071dec41a6dfce40b65d743ca31e30bf649ae38c6320e29eb2a2c9b19291b
+    name: make
+    evr: 1:4.4.1-9.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/n/ncurses-6.4-14.20240127.el10.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 3754389
+    checksum: sha256:bcdb7e3f20dd71395f11564f495fce3ee29d4cfdf0de7d33c374d5899359ccb8
+    name: ncurses
+    evr: 6.4-14.20240127.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/p/pkgconf-2.1.0-3.el10.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 347318
+    checksum: sha256:0303b586c85ac5a537a4497af1ca0c3a4254e20a6d67a673c7d81b2720717c5e
+    name: pkgconf
+    evr: 2.1.0-3.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/p/python-pip-23.3.2-7.el10.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 9449675
+    checksum: sha256:51f5574649698fec78ebdd6b310435c1af347622b111b5d45cc04542b7a43a7a
+    name: python-pip
+    evr: 23.3.2-7.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/p/python3.12-3.12.9-2.el10_0.3.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 20656404
+    checksum: sha256:4d2fc5ad223221185d22529ebfd6ccf888c71c9a89a2acae2beed4a8a36b0e49
+    name: python3.12
+    evr: 3.12.9-2.el10_0.3
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/v/vim-9.1.083-5.el10.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 14663463
+    checksum: sha256:5cffb74d78f0eb344804b289f55485d1d6a8304d4669840e9955d4efcd49c65d
+    name: vim
+    evr: 2:9.1.083-5.el10
+  module_metadata: []
